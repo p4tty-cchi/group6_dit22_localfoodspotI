@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Tavola</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!--
+    Group #: 6
+    Section: DIT 2-2
+    Theme: Italian Restaurant w/ PUP as color theme
+    Members and roles:
+      - Project Lead: Bauzon, Gian Patrick Angelo I.
+      - HTML Builder: Sabilla, Darren Joy
+      - CSS Stylist: Sibala, Symon
+      - Layout Engineer: Belarmino, Queen Shekinah
+      - Content & QA: Minalin, Renz
+
+      Github Link: https://github.com/p4tty-cchi/group6_dit22_localfoodspotI.git
+  -->
+
+  <!-- NAVIGATION -->
+  <header class="nav">
+    <a href="#home" class="logo">La Tavola</a>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#story">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#popular">Favorites</a></li>
+        <li><a href="#reservation">Reservation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO / PLATE WHEEL -->
+    <section class="hero" id="home">
+
+      <h1>Benvenuti! What would you like to eat today?</h1>
+      <div class="cta">
+        <a href="#reservation" class="btn btn-solid">Order now</a>
+        <a href="#menu" class="btn btn-outline">See full menu</a>
+      </div>
+
+      <!-- Radios stay directly inside .hero, before .stage -->
+      <input type="radio" name="dish" id="d1" checked>
+      <input type="radio" name="dish" id="d2">
+      <input type="radio" name="dish" id="d3">
+      <input type="radio" name="dish" id="d4">
+      <input type="radio" name="dish" id="d5">
+
+      <div class="stage">
+
+        <div class="wheel">
+          <a href="#cat-pasta" class="plate p1"><img src="images/P3.png" alt="Primi"></a>
+          <a href="#cat-mains" class="plate p2"><img src="images/P2.png" alt="Main Courses"></a>
+          <a href="#cat-dolci" class="plate p3"><img src="images/P1.png" alt="Dolci"></a>
+          <a href="#cat-pizza" class="plate p4"><img src="images/P5.png" alt="Pizze"></a>
+          <a href="#cat-antipasti" class="plate p5"><img src="images/P4.png" alt="Antipasti"></a>
+        </div>
+
+        <!-- Dish names -->
+        <p class="name n1"><a href="#cat-pasta">Primi [Pasta &amp; Risotto]</a></p>
+        <p class="name n2"><a href="#cat-mains">Secondi [Main Courses]</a></p>
+        <p class="name n3"><a href="#cat-dolci">Dolci [Desserts &amp; Digestifs]</a></p>
+        <p class="name n4"><a href="#cat-pizza">Pizze [Wood-Fired Pizzas]</a></p>
+        <p class="name n5"><a href="#cat-antipasti">Antipasti [Starters]</a></p>
+
+        <!-- Arrows: previous / next dish -->
+        <div class="arrows a1"><label for="d5">&larr;</label><label for="d2">&rarr;</label></div>
+        <div class="arrows a2"><label for="d1">&larr;</label><label for="d3">&rarr;</label></div>
+        <div class="arrows a3"><label for="d2">&larr;</label><label for="d4">&rarr;</label></div>
+        <div class="arrows a4"><label for="d3">&larr;</label><label for="d5">&rarr;</label></div>
+        <div class="arrows a5"><label for="d4">&larr;</label><label for="d1">&rarr;</label></div>
+      </div>
+
+      <a href="#story" class="scroll-cue">Scroll to discover our story</a>
+    </section>
+
+    <!-- OUR STORY -->
+    <section class="story wrap reveal" id="story">
+      <div class="split">
+        <div>
+          <p class="eyebrow">Discover</p>
+          <h2>Our Delicious Story</h2>
+          <p class="lead">La Tavola is a PUP- and Italy-themed restaurant founded by <strong>five PUP students</strong> who traveled to Italy, bringing authentic flavors home through a student-run kitchen built on <mark>tapang at malasakit</mark>. From creamy mushroom risotto and bubbling chicken parmigiana to the last bite of a classic tiramisu, every dish is cooked from scratch and served like family. Come in as a hungry iskolar, leave as one of our regulars.</p>
+          <a href="#reservation" class="link">Reserve your table</a>
+        </div>
+        <img src="images/P30.jpg" alt="Our Team">
+      </div>
+
+      <!-- Info bar -->
+      <div class="info glow">
+        <div>
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <b>Find us<small>PUP ITECH, Pureza St., Sta. Mesa, Manila</small></b>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <b>Open hours<small>Mon to Sat, 10:00 AM - 10:00 PM</small></b>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24"><path d="M6 3h12v18H6z"/><path d="M9 8h6M9 12h6"/></svg>
+          <b>Reservations<small>02 7728 5204</small></b>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu wrap" id="menu">
+      <p class="eyebrow">Discover</p>
+      <h2>Our Menu</h2>
+      <p class="lead"><p>Born from a life-changing trip to Italy by five PUP students, our menu blends timeless Italian culinary traditions with the unmistakable warmth of <em>tapang at malasakit</em>. Using seasonal ingredients, honest recipes, and a touch of magic from the nonna, we prepare every plate from scratch—from crisp bruschetta and wood-fired classics to hearty pasta favorites and indulgent tiramisu. Pull up a chair, bring your appetite, and experience authentic Italian comfort made for every <em>iskolar</em> and food lover alike.</p></p>
+
+      <!-- Category 1: Antipasti -->
+      <div class="menu-item">
+        <div class="menu-item" id="cat-antipasti"></div>
+        <input type="checkbox" id="m1" class="toggle">
+
+        <article class="row">
+          <img class="plate-in" src="images/P7.png" alt="Antipasti">
+          <div>
+            <h3>Antipasti [Starters]</h3>
+            <p>Cured meats, burrata and warm focaccia to start the evening.</p>
+            <label for="m1" class="btn btn-outline">View menu</label>
+          </div>
+        </article>
+
+        <div class="more">
+          <div class="more-inner">
+            <div class="meal" data-desc="Fresh mozzarella and tomato slices drizzled with olive oil and balsamic glaze.">
+              <img src="images/P13.jpg" alt="Burrata">
+              <h4>Caprese Salad</h4>
+              <span class="price">₱279</span>
+            </div>
+            <div class="meal" data-desc="Crispy toasted bread topped with fresh tomatoes, garlic, and basil.">
+              <img src="images/P14.jpg" alt="Bruschetta">
+              <h4>Bruschetta</h4>
+              <span class="price">₱199</span>
+            </div>
+            <div class="meal" data-desc="Crispy fried squid served with a side of marinara sauce.">
+              <img src="images/P15.jpg" alt="Fried calamari">
+              <h4>Calamari Fritti</h4>
+              <span class="price">₱299</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 2: Pizze -->
+      <div class="menu-item">
+        <div class="menu-item" id="cat-pasta">
+        <input type="checkbox" id="m2" class="toggle">
+
+        <article class="row rev">
+          <img class="plate-in" src="images/P17.png" alt="Pasta">
+          <div>
+            <h3>Pizze [Wood-Fired Pizzas]</h3>
+            <p>Tagliatelle, ravioli and gnocchi, rolled by hand every morning.</p>
+            <label for="m2" class="btn btn-outline">View menu</label>
+          </div>
+        </article>
+
+        <div class="more">
+          <div class="more-inner">
+            <div class="meal" data-desc="Classic tomato, fresh mozzarella, and basil pizza.">
+              <img src="images/P18.jpg" alt="Tagliatelle al ragù">
+              <h4>Pizza Margherita</h4>
+              <span class="price">₱299</span>
+            </div>
+            <div class="meal" data-desc="Cured ham, fresh arugula, mozzarella, and Parmesan pizza.">
+              <img src="images/P19.jpg" alt="Spinach ravioli">
+              <h4>Prosciutto e Rucola</h4>
+              <span class="price">₱449</span>
+            </div>
+            <div class="meal" data-desc="Folded pizza stuffed with ricotta, mozzarella, tomato, and salami.">
+              <img src="images/P20.jpg" alt="Gnocchi">
+              <h4>Calzone</h4>
+              <span class="price">₱249</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 3: Primi -->
+      <div class="menu-item">
+        <div class="menu-item" id="cat-dolci">
+        <input type="checkbox" id="m3" class="toggle">
+
+        <article class="row">
+          <img class="plate-in" src="images/P8.png" alt="Antipasti">
+          <div>
+            <h3>Primi [Pasta & Risotto]</h3>
+            <p>Cured meats, burrata and warm focaccia to start the evening.</p>
+            <label for="m3" class="btn btn-outline">View menu</label>
+          </div>
+        </article>
+
+        <div class="more">
+          <div class="more-inner">
+            <div class="meal" data-desc="Baked pasta layered with beef-tomato sauce, creamy béchamel, and melted cheese.">
+              <img src="images/P21.jpg" alt="Burrata">
+              <h4>Lasagna</h4>
+              <span class="price">₱399</span>
+            </div>
+            <div class="meal" data-desc="Classic spaghetti tossed in a savory tomato and ground beef sauce.">
+              <img src="images/P22.jpg" alt="Bruschetta">
+              <h4>Spaghetti</h4>
+              <span class="price">₱299</span>
+            </div>
+            <div class="meal" data-desc="Creamy Italian rice cooked with sautéed mushrooms, Parmesan, and truffle oil.">
+              <img src="images/P23.jpg" alt="Fried calamari">
+              <h4>Truffle Mushroom Risotto</h4>
+              <span class="price">₱429</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 4: Secondi -->
+      <div class="menu-item">
+        <div class="menu-item" id="cat-pizza">
+        <input type="checkbox" id="m4" class="toggle">
+
+        <article class="row rev">
+          <img class="plate-in" src="images/P16.png" alt="Pasta">
+          <div>
+            <h3>Secondi [Main Courses]</h3>
+            <p>Tagliatelle, ravioli and gnocchi, rolled by hand every morning.</p>
+            <label for="m4" class="btn btn-outline">View menu</label>
+          </div>
+        </article>
+
+        <div class="more">
+          <div class="more-inner">
+            <div class="meal" data-desc="Crispy breaded chicken breast baked with tomato sauce and melted mozzarella.">
+              <img src="images/P24.jpg" alt="Chicken Parmigiana">
+              <h4>Chicken Parmigiana</h4>
+              <span class="price">₱399</span>
+            </div>
+            <div class="meal" data-desc="Pan-seared veal cutlets layered with prosciutto and sage in white wine butter sauce.">
+              <img src="images/P25.jpg" alt="Saltimbocca">
+              <h4>Saltimbocca</h4>
+              <span class="price">₱449</span>
+            </div>
+            <div class="meal" data-desc="Herb and lemon-seasoned whole grilled sea bass with crispy skin.">
+              <img src="images/P26.jpg" alt="Grilled Branzino">
+              <h4>Grilled Branzino</h4>
+              <span class="price">₱499</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 5: Dolci -->
+      <div class="menu-item">
+        <div class="menu-item" id="cat-mains"></div>
+        <input type="checkbox" id="m5" class="toggle">
+
+        <article class="row">
+          <img class="plate-in" src="images/P9.png" alt="Desserts">
+          <div>
+            <h3>Dolci [Desserts & Digestifs]</h3>
+            <p>Tiramisù, panna cotta and affogato to finish sweetly.</p>
+            <label for="m5" class="btn btn-outline">View menu</label>
+          </div>
+        </article>
+
+        <div class="more">
+          <div class="more-inner">
+            <div class="meal" data-desc="A creamy, smooth Italian ice cream made with milk, sugar and natural flavorings, served in a variety of flavors.">
+              <img src="images/P27.jpg" alt="Italian Gelato">
+              <h4>Italian Gelato</h4>
+              <span class="price">₱199</span>
+            </div>
+            <div class="meal" data-desc="A classic Italian dessert made by pouring a shot of hot espresso over a scoop of vanilla gelato, creating a deliciously creamy and bitter-sweet treat.">
+              <img src="images/P28.jpg" alt="Affogato">
+              <h4>Affogato</h4>
+              <span class="price">₱229</span>
+            </div>
+            <div class="meal" data-desc="A beloved Italian layered dessert made of espresso-soaked ladyfinger biscuits (savoiardi) and creamy, whipped mascarpone cheese, finished with a generous dusting of rich cocoa powder.">
+              <img src="images/P29.jpg" alt="Tiramisù">
+              <h4>Tiramisu</h4>
+              <span class="price">₱249</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR DISHES -->
+    <section class="popular wrap reveal" id="popular">
+      <p class="eyebrow">Discover</p>
+      <h2>Our Popular Dishes</h2>
+      <div class="cards">
+        <figure>
+          <img src="images/P10.jpg" alt="Tagliatelle al ragù">
+          <figcaption>
+            <b>Tagliatelle al ragù</b>
+            <span>₱349</span>
+            <p>A traditional Italian pasta dish featuring ribbons of fresh egg pasta tossed in a rich, slow-cooked meat sauce made with beef and pork.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/P11.png" alt="Saltimbocca alla romana">
+          <figcaption>
+            <b>Saltimbocca</b>
+            <span>₱449</span>
+            <p>A classic Roman specialty consisting of tender veal cutlets topped with savory prosciutto and aromatic fresh sage leaves, pan-seared and finished in a delicate white wine and butter sauce.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/P12.png" alt="Tiramisù">
+          <figcaption>
+            <b>Tiramisù</b>
+            <span>₱249</span>
+            <p>A beloved Italian layered dessert made of espresso-soaked ladyfinger biscuits (savoiardi) and creamy, whipped mascarpone cheese, finished with a generous dusting of rich cocoa powder.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- OPENING HOURS -->
+    <section class="hours wrap reveal" id="hours">
+      <p class="eyebrow">Visit us</p>
+      <h2>Opening Hours</h2>
+      <table class="hours-table">
+        <thead>
+          <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Hours</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday to Saturday</td>
+            <td>10:00 AM - 10:00 PM</td>
+          </tr>
+          <tr>
+            <td>Sunday</td>
+            <td>Closed</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- RESERVATION -->
+    <section class="reservation" id="reservation">
+      <p class="eyebrow">Reservation</p>
+      <h2>Book Your Table</h2>
+      <form action="#" method="post">
+        <input type="text" placeholder="Name" aria-label="Name" required>
+        <input type="number" placeholder="Persons" aria-label="Persons" min="1" required>
+        <input type="time" aria-label="Time" required>
+        <input type="date" aria-label="Date" required>
+        <button class="btn btn-solid" type="submit">Book a table</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="wrap">
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#story">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#popular">Favorites</a>
+    </nav>
+    <form class="mail" action="#" method="post">
+      <p>Be the first to know our latest news and promos.</p>
+      <div>
+        <input type="email" placeholder="Email" aria-label="Email" required>
+        <button type="submit">Subscribe</button>
+      </div>
+    </form>
+    <address>
+      <p class="eyebrow">Contacts</p>
+      02 7728 5204<br>PUP ITECH, Pureza St., Sta. Mesa, Manila<br>Mon to Sat, 10:00 AM - 10:00 PM<br>
+      <a href="https://www.pup.edu.ph" target="_blank" rel="noopener">Polytechnic University of the Philippines</a>
+    </address>
+    <p class="copyright">&copy; Edem Restaurant. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
